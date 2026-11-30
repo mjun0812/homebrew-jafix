@@ -30,7 +30,7 @@ class Jafix < Formula
 
   test do
     assert_equal "jafix #{version}\n", shell_output("#{bin}/jafix --version")
-    ENV["XDG_CONFIG_HOME"] = testpath
+    ENV["XDG_CONFIG_HOME"] = testpath.to_s
     sample = testpath/"sample.md"
     sample.write("これは（確認）です。\n")
     system bin/"jafix", "fix", sample
