@@ -1,18 +1,21 @@
-# Homebrew tap for jafix
+# Homebrew tap for jafix (moved)
 
-Install [jafix](https://github.com/mjun0812/jafix) on Apple Silicon Mac or Linux (x86_64 or ARM64).
+This repository has moved to the shared tap [mjun0812/homebrew-tap](https://github.com/mjun0812/homebrew-tap). It no longer has a formula and is kept only to guide existing users.
 
-```sh
-brew install mjun0812/jafix/jafix
-```
-
-To upgrade after a new version is published, run these commands.
+Install [jafix](https://github.com/mjun0812/jafix) from the new tap.
 
 ```sh
-brew update
-brew upgrade mjun0812/jafix/jafix
+brew install mjun0812/tap/jafix
 ```
 
-## Updating the formula
+## If you installed jafix from this tap
 
-After publishing a stable [jafix release](https://github.com/mjun0812/jafix/releases), update `version` and the three `sha256` values in `Formula/jafix.rb` from the release's `checksums.txt`. The installation workflow checks all three platforms.
+Run `brew update`. Homebrew finds the entry in `tap_migrations.json` and guides you to the new tap.
+
+If you prefer to switch by hand, run these commands.
+
+```sh
+brew uninstall jafix
+brew untap mjun0812/jafix
+brew install mjun0812/tap/jafix
+```
